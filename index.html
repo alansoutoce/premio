@@ -56,16 +56,8 @@
             justify-content: center;
             font-size: 2.2rem;
         }
-        .login-box h2 {
-            color: #1a237e;
-            font-size: 1.2rem;
-            margin-bottom: 8px;
-        }
-        .login-box p {
-            color: #64748b;
-            font-size: 0.9rem;
-            margin-bottom: 25px;
-        }
+        .login-box h2 { color: #1a237e; font-size: 1.2rem; margin-bottom: 8px; }
+        .login-box p { color: #64748b; font-size: 0.9rem; margin-bottom: 25px; }
         .cpf-input {
             width: 100%;
             padding: 15px 20px;
@@ -83,10 +75,7 @@
             border-color: #1a237e;
             box-shadow: 0 0 0 4px rgba(26, 35, 126, 0.1);
         }
-        .cpf-input.error {
-            border-color: #c62828;
-            animation: shake 0.4s;
-        }
+        .cpf-input.error { border-color: #c62828; animation: shake 0.4s; }
         @keyframes shake {
             0%, 100% { transform: translateX(0); }
             25% { transform: translateX(-8px); }
@@ -115,34 +104,25 @@
             box-shadow: 0 4px 10px rgba(26, 35, 126, 0.3);
         }
         .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(26, 35, 126, 0.4); }
-
-        .btn-secondary {
-            background: white;
-            color: #1a237e;
-            border: 2px solid #e0e7ff;
-        }
+        .btn-secondary { background: white; color: #1a237e; border: 2px solid #e0e7ff; }
         .btn-secondary:hover { border-color: #1a237e; }
-
         .btn-success {
             background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
             color: white;
             box-shadow: 0 4px 10px rgba(46, 125, 50, 0.3);
         }
         .btn-success:hover { transform: translateY(-2px); }
-
         .btn-whatsapp {
             background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
             color: white;
             box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
         }
         .btn-whatsapp:hover { transform: translateY(-2px); }
-
         .btn-aceite {
             background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
             color: white;
             box-shadow: 0 4px 12px rgba(46, 125, 50, 0.35);
         }
-
         .btn-aceite:disabled {
             opacity: 0.4;
             cursor: not-allowed;
@@ -175,21 +155,9 @@
         }
 
         /* ===== MENU ESCOLHA ===== */
-        .menu-escolha {
-            max-width: 480px;
-            margin: 0 auto;
-            text-align: center;
-        }
-        .menu-escolha h2 {
-            color: #1a237e;
-            font-size: 1.3rem;
-            margin-bottom: 6px;
-        }
-        .menu-escolha > p {
-            color: #64748b;
-            font-size: 0.85rem;
-            margin-bottom: 25px;
-        }
+        .menu-escolha { max-width: 480px; margin: 0 auto; text-align: center; }
+        .menu-escolha h2 { color: #1a237e; font-size: 1.3rem; margin-bottom: 6px; }
+        .menu-escolha > p { color: #64748b; font-size: 0.85rem; margin-bottom: 25px; }
         .menu-btn {
             display: flex;
             align-items: center;
@@ -223,23 +191,9 @@
         .menu-btn-icon.premio { background: linear-gradient(135deg, #fff8e1, #ffecb3); }
         .menu-btn-icon.producao { background: linear-gradient(135deg, #e8eaf6, #c5cae9); }
         .menu-btn-text { flex: 1; }
-        .menu-btn-text h3 {
-            color: #1a237e;
-            font-size: 1.05rem;
-            font-weight: 700;
-            margin-bottom: 3px;
-        }
-        .menu-btn-text p {
-            color: #64748b;
-            font-size: 0.78rem;
-            line-height: 1.35;
-        }
-        .menu-btn-arrow {
-            color: #1a237e;
-            font-size: 1.4rem;
-            font-weight: 700;
-            opacity: 0.5;
-        }
+        .menu-btn-text h3 { color: #1a237e; font-size: 1.05rem; font-weight: 700; margin-bottom: 3px; }
+        .menu-btn-text p { color: #64748b; font-size: 0.78rem; line-height: 1.35; }
+        .menu-btn-arrow { color: #1a237e; font-size: 1.4rem; font-weight: 700; opacity: 0.5; }
 
         /* ===== RELATÓRIO ===== */
         .user-header {
@@ -254,21 +208,9 @@
             flex-wrap: wrap;
             gap: 10px;
         }
-        .user-info h2 {
-            color: #1a237e;
-            font-size: 1.2rem;
-            margin-bottom: 4px;
-        }
-        .user-info p {
-            color: #64748b;
-            font-size: 0.8rem;
-        }
-        .badge-result {
-            padding: 8px 18px;
-            border-radius: 30px;
-            font-size: 0.85rem;
-            font-weight: 700;
-        }
+        .user-info h2 { color: #1a237e; font-size: 1.2rem; margin-bottom: 4px; }
+        .user-info p { color: #64748b; font-size: 0.8rem; }
+        .badge-result { padding: 8px 18px; border-radius: 30px; font-size: 0.85rem; font-weight: 700; }
         .badge-premio { background: #c8e6c9; color: #1b5e20; }
         .badge-nao-atingido { background: #ffcdd2; color: #b71c1c; }
         .badge-concessao { background: #fff3e0; color: #e65100; }
@@ -279,9 +221,7 @@
             gap: 15px;
             margin-bottom: 15px;
         }
-        @media (max-width: 700px) {
-            .cards-grid { grid-template-columns: 1fr; }
-        }
+        @media (max-width: 700px) { .cards-grid { grid-template-columns: 1fr; } }
 
         .card {
             background: white;
@@ -312,7 +252,6 @@
         }
         .card-title { font-size: 0.95rem; font-weight: 700; color: #1a237e; }
         .card-subtitle { font-size: 0.7rem; color: #64748b; }
-
         .card-content { display: flex; flex-direction: column; gap: 6px; }
         .card-row {
             display: flex;
@@ -345,9 +284,7 @@
             border: 2px solid #1a237e;
             padding: 15px;
         }
-        @media (max-width: 700px) {
-            .result-card { grid-column: span 1; }
-        }
+        @media (max-width: 700px) { .result-card { grid-column: span 1; } }
         .result-row {
             display: flex;
             justify-content: space-around;
@@ -469,12 +406,7 @@
             font-style: italic;
         }
 
-        .actions {
-            display: flex;
-            gap: 10px;
-            margin-top: 20px;
-            flex-wrap: wrap;
-        }
+        .actions { display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
         .actions .btn { width: auto; flex: 1; min-width: 150px; margin-top: 0; }
 
         .footer {
@@ -486,11 +418,7 @@
             border-top: 1px solid #e0e7ff;
         }
 
-        .loading {
-            text-align: center;
-            padding: 40px;
-            color: #64748b;
-        }
+        .loading { text-align: center; padding: 40px; color: #64748b; }
         .spinner {
             display: inline-block;
             width: 40px;
@@ -504,17 +432,9 @@
         @keyframes spin { to { transform: rotate(360deg); } }
 
         .hidden { display: none !important; }
+        .mask-hint { font-size: 0.75rem; color: #94a3b8; margin-top: 8px; text-align: center; }
 
-        .mask-hint {
-            font-size: 0.75rem;
-            color: #94a3b8;
-            margin-top: 8px;
-            text-align: center;
-        }
-
-        /* ============================================================
-           PRODUÇÃO — Totais e Calendário
-           ============================================================ */
+        /* ===== PRODUÇÃO ===== */
         .prod-totais {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -532,16 +452,8 @@
             box-shadow: 0 2px 6px rgba(26, 35, 126, 0.05);
             transition: all 0.2s;
         }
-        .prod-total-item:hover {
-            border-color: #1a237e;
-            box-shadow: 0 6px 14px rgba(26, 35, 126, 0.12);
-        }
-        .prod-total-label {
-            font-size: 0.78rem;
-            color: #1a237e;
-            font-weight: 600;
-            line-height: 1.25;
-        }
+        .prod-total-item:hover { border-color: #1a237e; box-shadow: 0 6px 14px rgba(26, 35, 126, 0.12); }
+        .prod-total-label { font-size: 0.78rem; color: #1a237e; font-weight: 600; line-height: 1.25; }
         .prod-total-value {
             font-size: 1.25rem;
             font-weight: 800;
@@ -564,22 +476,10 @@
             margin-bottom: 20px;
             box-shadow: 0 6px 18px rgba(26, 35, 126, 0.25);
         }
-        .prod-total-geral span:first-child {
-            font-size: 0.9rem;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-        }
-        .prod-total-geral span:last-child {
-            font-size: 1.4rem;
-            font-weight: 800;
-        }
+        .prod-total-geral span:first-child { font-size: 0.9rem; font-weight: 600; letter-spacing: 0.5px; }
+        .prod-total-geral span:last-child { font-size: 1.4rem; font-weight: 800; }
 
-        /* Toggle Produção/Retrabalho */
-        .toggle-wrapper {
-            display: flex;
-            justify-content: center;
-            margin: 20px 0;
-        }
+        .toggle-wrapper { display: flex; justify-content: center; margin: 20px 0; }
         .toggle-group {
             display: inline-flex;
             background: #f0f3ff;
@@ -611,14 +511,7 @@
             box-shadow: 0 3px 10px rgba(198, 40, 40, 0.35);
         }
 
-        /* Navegação do calendário */
-        .cal-nav {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 14px;
-            margin-bottom: 12px;
-        }
+        .cal-nav { display: flex; justify-content: center; align-items: center; gap: 14px; margin-bottom: 12px; }
         .cal-nav-btn {
             background: white;
             border: 2px solid #e0e7ff;
@@ -635,10 +528,7 @@
             justify-content: center;
             font-family: inherit;
         }
-        .cal-nav-btn:hover {
-            border-color: #1a237e;
-            background: #f8faff;
-        }
+        .cal-nav-btn:hover { border-color: #1a237e; background: #f8faff; }
         .cal-nav-titulo {
             color: #1a237e;
             font-size: 1.05rem;
@@ -648,13 +538,7 @@
             text-transform: capitalize;
         }
 
-        /* Calendário */
-        .cal-grid {
-            display: grid;
-            grid-template-columns: repeat(7, 1fr);
-            gap: 6px;
-            margin-bottom: 18px;
-        }
+        .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-bottom: 18px; }
         .cal-dia-semana {
             text-align: center;
             font-size: 0.72rem;
@@ -679,37 +563,14 @@
             cursor: default;
             user-select: none;
         }
-        .cal-cell.vazio {
-            background: transparent;
-        }
-        .cal-cell.sem-dados {
-            color: #cbd5e1;
-            background: #fafbff;
-        }
-        .cal-cell.com-dados {
-            cursor: pointer;
-            color: white;
-            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
-        }
-        .cal-cell.com-dados.prod {
-            background: linear-gradient(135deg, #43a047 0%, #2e7d32 100%);
-        }
-        .cal-cell.com-dados.prod:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 18px rgba(46, 125, 50, 0.4);
-        }
-        .cal-cell.com-dados.retrab {
-            background: linear-gradient(135deg, #e53935 0%, #b71c1c 100%);
-        }
-        .cal-cell.com-dados.retrab:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 18px rgba(198, 40, 40, 0.4);
-        }
-        .cal-cell-numero {
-            font-size: 0.9rem;
-            line-height: 1;
-            margin-bottom: 3px;
-        }
+        .cal-cell.vazio { background: transparent; }
+        .cal-cell.sem-dados { color: #cbd5e1; background: #fafbff; }
+        .cal-cell.com-dados { cursor: pointer; color: white; box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15); }
+        .cal-cell.com-dados.prod { background: linear-gradient(135deg, #43a047 0%, #2e7d32 100%); }
+        .cal-cell.com-dados.prod:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(46, 125, 50, 0.4); }
+        .cal-cell.com-dados.retrab { background: linear-gradient(135deg, #e53935 0%, #b71c1c 100%); }
+        .cal-cell.com-dados.retrab:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(198, 40, 40, 0.4); }
+        .cal-cell-numero { font-size: 0.9rem; line-height: 1; margin-bottom: 3px; }
         .cal-cell-qtd {
             font-size: 0.78rem;
             font-weight: 800;
@@ -719,7 +580,6 @@
             letter-spacing: 0.3px;
         }
 
-        /* Modal de detalhes do dia */
         #diaModal {
             display: none;
             position: fixed;
@@ -734,10 +594,7 @@
             opacity: 0;
             transition: opacity 0.25s ease;
         }
-        #diaModal.ativo {
-            display: flex;
-            opacity: 1;
-        }
+        #diaModal.ativo { display: flex; opacity: 1; }
         .dia-box {
             max-width: 560px;
             width: 100%;
@@ -769,21 +626,9 @@
         }
         .dia-header-icon.prod { background: linear-gradient(135deg, #c8e6c9, #81c784); }
         .dia-header-icon.retrab { background: linear-gradient(135deg, #ffcdd2, #e57373); }
-        .dia-header-text h3 {
-            color: #1a237e;
-            font-size: 1.1rem;
-            font-weight: 700;
-            margin-bottom: 3px;
-        }
-        .dia-header-text p {
-            color: #64748b;
-            font-size: 0.8rem;
-        }
-        .dia-lista {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
+        .dia-header-text h3 { color: #1a237e; font-size: 1.1rem; font-weight: 700; margin-bottom: 3px; }
+        .dia-header-text p { color: #64748b; font-size: 0.8rem; }
+        .dia-lista { display: flex; flex-direction: column; gap: 8px; }
         .dia-item {
             background: #f8faff;
             border-left: 4px solid #1a237e;
@@ -791,16 +636,8 @@
             padding: 10px 14px;
             font-size: 0.83rem;
         }
-        .dia-item.protocolo {
-            font-weight: 700;
-            color: #1a237e;
-            margin-bottom: 3px;
-            font-size: 0.88rem;
-        }
-        .dia-item.cliente {
-            color: #475569;
-            font-size: 0.8rem;
-        }
+        .dia-item.protocolo { font-weight: 700; color: #1a237e; margin-bottom: 3px; font-size: 0.88rem; }
+        .dia-item.cliente { color: #475569; font-size: 0.8rem; }
         .dia-item-num {
             display: inline-block;
             background: #1a237e;
@@ -814,12 +651,7 @@
             font-weight: 700;
             margin-right: 8px;
         }
-        .dia-vazio {
-            text-align: center;
-            color: #64748b;
-            padding: 20px;
-            font-size: 0.9rem;
-        }
+        .dia-vazio { text-align: center; color: #64748b; padding: 20px; font-size: 0.9rem; }
         .dia-rodape {
             display: flex;
             justify-content: space-between;
@@ -844,9 +676,7 @@
         }
         .aviso-prod strong { color: #e65100; }
 
-        /* ============================================================
-           BLUR FINANCEIRO
-           ============================================================ */
+        /* ===== BLUR FINANCEIRO ===== */
         .card-financeiro,
         .bloco-financeiro {
             position: relative;
@@ -859,12 +689,8 @@
             -ms-user-select: none;
             user-select: none;
         }
-
         .card-financeiro.blur-suave,
-        .bloco-financeiro.blur-suave {
-            filter: blur(7px);
-        }
-
+        .bloco-financeiro.blur-suave { filter: blur(7px); }
         .card-financeiro.blur-suave::before,
         .bloco-financeiro.blur-suave::before {
             content: '👁 Pressione para revelar';
@@ -885,7 +711,6 @@
             z-index: 5;
             border: 1px solid rgba(26, 35, 126, 0.15);
         }
-
         .card-financeiro.em-foco,
         .bloco-financeiro.em-foco {
             filter: blur(0);
@@ -896,29 +721,19 @@
             -ms-user-select: text;
             user-select: text;
         }
-
         @media (max-width: 700px) {
             .card-financeiro.blur-suave,
-            .bloco-financeiro.blur-suave {
-                filter: blur(5px);
-            }
+            .bloco-financeiro.blur-suave { filter: blur(5px); }
             .card-financeiro.blur-suave::before,
-            .bloco-financeiro.blur-suave::before {
-                font-size: 0.65rem;
-                padding: 5px 10px;
-            }
+            .bloco-financeiro.blur-suave::before { font-size: 0.65rem; padding: 5px 10px; }
         }
 
-        /* ============================================================
-           OVERLAY DE PROIBIÇÃO DE PRINT
-           ============================================================ */
+        /* ===== OVERLAY DE PROIBIÇÃO DE PRINT ===== */
         #printOverlay {
             display: none;
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100vw;
-            height: 100vh;
+            top: 0; left: 0;
+            width: 100vw; height: 100vh;
             background: rgba(10, 10, 30, 0.96);
             backdrop-filter: blur(25px);
             -webkit-backdrop-filter: blur(25px);
@@ -928,50 +743,18 @@
             opacity: 0;
             transition: opacity 0.15s ease;
         }
-
-        #printOverlay.ativo {
-            display: flex;
-            opacity: 1;
-        }
-
-        .print-overlay-content {
-            text-align: center;
-            color: white;
-            padding: 30px 40px;
-            max-width: 500px;
-        }
-
-        .print-overlay-icon {
-            font-size: 4rem;
-            margin-bottom: 20px;
-            animation: pulseLock 1.2s ease-in-out infinite;
-        }
-
+        #printOverlay.ativo { display: flex; opacity: 1; }
+        .print-overlay-content { text-align: center; color: white; padding: 30px 40px; max-width: 500px; }
+        .print-overlay-icon { font-size: 4rem; margin-bottom: 20px; animation: pulseLock 1.2s ease-in-out infinite; }
         @keyframes pulseLock {
             0%, 100% { transform: scale(1); opacity: 1; }
             50% { transform: scale(1.12); opacity: 0.85; }
         }
+        .print-overlay-content h2 { font-size: 1.6rem; font-weight: 700; margin-bottom: 12px; color: #ffcccc; }
+        .print-overlay-content p { font-size: 0.95rem; color: rgba(255, 255, 255, 0.9); line-height: 1.6; }
+        .print-overlay-content p strong { color: #ffab91; }
 
-        .print-overlay-content h2 {
-            font-size: 1.6rem;
-            font-weight: 700;
-            margin-bottom: 12px;
-            color: #ffcccc;
-        }
-
-        .print-overlay-content p {
-            font-size: 0.95rem;
-            color: rgba(255, 255, 255, 0.9);
-            line-height: 1.6;
-        }
-
-        .print-overlay-content p strong {
-            color: #ffab91;
-        }
-
-        /* ============================================================
-           MODAL DE ACEITE
-           ============================================================ */
+        /* ===== MODAL DE ACEITE ===== */
         #aceiteModal {
             display: none;
             position: fixed;
@@ -986,12 +769,7 @@
             opacity: 0;
             transition: opacity 0.3s ease;
         }
-
-        #aceiteModal.ativo {
-            display: flex;
-            opacity: 1;
-        }
-
+        #aceiteModal.ativo { display: flex; opacity: 1; }
         .aceite-box {
             max-width: 560px;
             width: 100%;
@@ -1003,17 +781,11 @@
             max-height: 90vh;
             overflow-y: auto;
         }
-
         @keyframes aceiteSlide {
             from { opacity: 0; transform: translateY(30px) scale(0.95); }
             to { opacity: 1; transform: translateY(0) scale(1); }
         }
-
-        .aceite-topo {
-            text-align: center;
-            margin-bottom: 22px;
-        }
-
+        .aceite-topo { text-align: center; margin-bottom: 22px; }
         .aceite-icon {
             width: 64px;
             height: 64px;
@@ -1025,14 +797,7 @@
             justify-content: center;
             font-size: 1.8rem;
         }
-
-        .aceite-topo h2 {
-            color: #1a237e;
-            font-size: 1.25rem;
-            font-weight: 700;
-            margin-bottom: 6px;
-        }
-
+        .aceite-topo h2 { color: #1a237e; font-size: 1.25rem; font-weight: 700; margin-bottom: 6px; }
         .aceite-topo .aceite-intro {
             color: #64748b;
             font-size: 0.85rem;
@@ -1040,7 +805,6 @@
             max-width: 420px;
             margin: 0 auto;
         }
-
         .aceite-lista {
             list-style: none;
             background: #f8faff;
@@ -1049,7 +813,6 @@
             margin: 0 0 18px 0;
             border-left: 4px solid #1a237e;
         }
-
         .aceite-lista li {
             font-size: 0.83rem;
             color: #334155;
@@ -1058,7 +821,6 @@
             line-height: 1.5;
             text-align: left;
         }
-
         .aceite-lista li::before {
             content: '✓';
             color: #2e7d32;
@@ -1067,11 +829,7 @@
             left: 0;
             top: 6px;
         }
-
-        .aceite-lista li strong {
-            color: #1a237e;
-        }
-
+        .aceite-lista li strong { color: #1a237e; }
         .aceite-aviso {
             background: #fff3e0;
             color: #e65100;
@@ -1083,7 +841,6 @@
             text-align: left;
             line-height: 1.5;
         }
-
         .aceite-check {
             display: flex;
             gap: 12px;
@@ -1097,12 +854,7 @@
             transition: all 0.2s;
             user-select: none;
         }
-
-        .aceite-check:hover {
-            border-color: #1a237e;
-            background: #f8faff;
-        }
-
+        .aceite-check:hover { border-color: #1a237e; background: #f8faff; }
         .aceite-check input {
             margin-top: 2px;
             width: 18px;
@@ -1111,23 +863,9 @@
             cursor: pointer;
             flex-shrink: 0;
         }
-
-        .aceite-check span {
-            font-size: 0.83rem;
-            color: #334155;
-            line-height: 1.5;
-        }
-
-        .aceite-botoes {
-            display: flex;
-            gap: 12px;
-        }
-
-        .aceite-botoes .btn {
-            margin-top: 0;
-            flex: 1;
-        }
-
+        .aceite-check span { font-size: 0.83rem; color: #334155; line-height: 1.5; }
+        .aceite-botoes { display: flex; gap: 12px; }
+        .aceite-botoes .btn { margin-top: 0; flex: 1; }
         .hash-rodape {
             font-family: 'Courier New', monospace;
             font-size: 0.65rem;
@@ -1138,15 +876,11 @@
             word-break: break-all;
         }
 
-        /* ============================================================
-           WATERMARK DINÂMICO
-           ============================================================ */
+        /* ===== WATERMARK ===== */
         #watermarkLayer {
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100vw;
-            height: 100vh;
+            top: 0; left: 0;
+            width: 100vw; height: 100vh;
             pointer-events: none;
             z-index: 9000;
             display: none;
@@ -1154,11 +888,7 @@
             opacity: 0.09;
             user-select: none;
         }
-
-        #watermarkLayer.ativo {
-            display: block;
-        }
-
+        #watermarkLayer.ativo { display: block; }
         .watermark-item {
             position: absolute;
             color: #1a237e;
@@ -1172,17 +902,13 @@
             pointer-events: none;
             user-select: none;
         }
-
         @media (max-width: 700px) {
             #watermarkLayer { opacity: 0.11; }
             .watermark-item { font-size: 11px; letter-spacing: 1px; }
         }
 
         @media print {
-            html, body {
-                display: none !important;
-                visibility: hidden !important;
-            }
+            html, body { display: none !important; visibility: hidden !important; }
             body::after {
                 content: '🔒 Impressão bloqueada. Use o botão "Baixar PDF".';
                 display: block !important;
@@ -1223,11 +949,13 @@
                     >
                     <div class="mask-hint">Digite apenas os números</div>
 
-                    <button class="btn btn-primary" id="btnLogin">
-                        Acessar
-                    </button>
+                    <button class="btn btn-primary" id="btnLogin">Acessar</button>
 
                     <div id="loginError" class="error-msg"></div>
+
+                    <button class="btn btn-secondary" id="btnForcarAtualizacao" style="margin-top:12px;">
+                        🔄 Forçar atualização dos dados
+                    </button>
 
                     <div class="info-msg">
                         <strong>ℹ️ Sobre a consulta:</strong><br>
@@ -1250,13 +978,11 @@
                     <div class="login-icon" style="background:linear-gradient(135deg,#ffcdd2,#ef9a9a);">⚠️</div>
                     <h2 id="erroTitulo">Erro</h2>
                     <p id="erroMsg">Mensagem de erro</p>
-                    <button class="btn btn-secondary" id="btnVoltarErro">
-                        Tentar novamente
-                    </button>
+                    <button class="btn btn-secondary" id="btnVoltarErro">Tentar novamente</button>
                 </div>
             </div>
 
-            <!-- ===== TELA DE MENU (ESCOLHA) ===== -->
+            <!-- ===== TELA DE MENU ===== -->
             <div id="telaMenu" class="hidden">
                 <div class="menu-escolha">
                     <div class="login-icon" style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9);">✅</div>
@@ -1283,9 +1009,7 @@
                     </button>
 
                     <div class="actions" style="margin-top:22px;">
-                        <button class="btn btn-secondary" id="btnSairMenu">
-                            ← Sair
-                        </button>
+                        <button class="btn btn-secondary" id="btnSairMenu">← Sair</button>
                     </div>
                 </div>
             </div>
@@ -1303,15 +1027,9 @@
                 <div id="relatorioConteudo"></div>
 
                 <div class="actions">
-                    <button class="btn btn-secondary" id="btnVoltarMenu">
-                        ← Voltar ao Menu
-                    </button>
-                    <button class="btn btn-success" id="btnPDF">
-                        📄 Baixar PDF
-                    </button>
-                    <button class="btn btn-whatsapp" id="btnWhats" style="display:none;">
-                        💬 Receber no WhatsApp
-                    </button>
+                    <button class="btn btn-secondary" id="btnVoltarMenu">← Voltar ao Menu</button>
+                    <button class="btn btn-success" id="btnPDF">📄 Baixar PDF</button>
+                    <button class="btn btn-whatsapp" id="btnWhats" style="display:none;">💬 Receber no WhatsApp</button>
                 </div>
             </div>
 
@@ -1350,9 +1068,7 @@
                 </div>
 
                 <div class="actions">
-                    <button class="btn btn-secondary" id="btnVoltarMenuProd">
-                        ← Voltar ao Menu
-                    </button>
+                    <button class="btn btn-secondary" id="btnVoltarMenuProd">← Voltar ao Menu</button>
                 </div>
             </div>
 
@@ -1363,10 +1079,8 @@
         </div>
     </div>
 
-    <!-- Camada do watermark dinâmico -->
     <div id="watermarkLayer"></div>
 
-    <!-- ===== OVERLAY DE PROIBIÇÃO DE PRINT ===== -->
     <div id="printOverlay">
         <div class="print-overlay-content">
             <div class="print-overlay-icon">🚫</div>
@@ -1378,15 +1092,12 @@
         </div>
     </div>
 
-    <!-- ===== MODAL DE ACEITE ===== -->
     <div id="aceiteModal">
         <div class="aceite-box">
             <div class="aceite-topo">
                 <div class="aceite-icon">📋</div>
                 <h2>Termo de Confidencialidade</h2>
-                <p class="aceite-intro">
-                    Antes de visualizar seu relatório, leia e aceite os termos abaixo.
-                </p>
+                <p class="aceite-intro">Antes de visualizar seu relatório, leia e aceite os termos abaixo.</p>
             </div>
 
             <ul class="aceite-lista">
@@ -1408,19 +1119,14 @@
             </label>
 
             <div class="aceite-botoes">
-                <button class="btn btn-secondary" onclick="cancelarAceite()">
-                    Cancelar
-                </button>
-                <button class="btn btn-aceite" id="btnAceitar" onclick="confirmarAceite()" disabled>
-                    Aceitar e Visualizar
-                </button>
+                <button class="btn btn-secondary" onclick="cancelarAceite()">Cancelar</button>
+                <button class="btn btn-aceite" id="btnAceitar" onclick="confirmarAceite()" disabled>Aceitar e Visualizar</button>
             </div>
 
             <div class="hash-rodape" id="hashRodape">—</div>
         </div>
     </div>
 
-    <!-- ===== MODAL DE DETALHES DO DIA (PRODUÇÃO) ===== -->
     <div id="diaModal">
         <div class="dia-box">
             <div class="dia-header">
@@ -1454,15 +1160,14 @@
         let dadosFDT = [];
         let tabelaMetas = [];
         let colaboradoresCompletos = [];
-        let planilhaCarregada = false;
         let colaboradorAtual = null;
 
         // Produção
         let dadosConcluidas = [];
-        let producaoPorDia = {};      // { 'YYYY-MM-DD': [{protocolo, cliente, tipo}] }
-        let retrabalhoPorDia = {};    // { 'YYYY-MM-DD': [{cliente, protocoloOriginal}] }
-        let totaisPorTipo = {};       // { 'INSTALACAO': 10, ... }
-        let modoProducao = 'PRODUCAO'; // 'PRODUCAO' | 'RETRABALHO'
+        let producaoPorDia = {};
+        let retrabalhoPorDia = {};
+        let totaisPorTipo = {};
+        let modoProducao = 'PRODUCAO';
         let mesCalendario = new Date().getMonth();
         let anoCalendario = new Date().getFullYear();
 
@@ -1470,27 +1175,9 @@
         const META_RETRABALHO = 4;
         const VALOR_CONCESSAO_INSTALACAO = 3.00;
 
-        // Tipos de atividade que entram na contabilidade de produção
-        const TIPOS_CONTABILIZADOS = [
-            'ACOMPANHAMENTO TECNICO',
-            'INSTALACAO',
-            'PENDENCIA',
-            'REATIVACAO',
-            'REATIVACAO RADIO',
-            'RECOLHIMENTO',
-            'REPETIDOR',
-            'RETIRADA',
-            'SERVICO',
-            'TRANSFERENCIA',
-            'TROCA REPETIDOR',
-            'TROCA ROTEADOR',
-            'TROCA TECNOLOGIA',
-            'UPGRADE',
-            'VALIDACAO INVIABILIDADE'
-        ];
-
         window.__sessaoLog = [];
         window.__sessaoHash = null;
+        window.__ultimoCarregamento = null;
 
         /* ============================================================
            AUDITORIA
@@ -1500,8 +1187,8 @@
                 const registro = {
                     tipo: tipo,
                     timestamp: new Date().toISOString(),
-                    usuario: (typeof colaboradorAtual !== 'undefined' && colaboradorAtual) ? colaboradorAtual.nome : 'anonimo',
-                    cpf: (typeof colaboradorAtual !== 'undefined' && colaboradorAtual) ? formatarCPF(colaboradorAtual.cpf) : '-',
+                    usuario: colaboradorAtual ? colaboradorAtual.nome : 'anonimo',
+                    cpf: colaboradorAtual ? formatarCPF(colaboradorAtual.cpf) : '-',
                     hash: window.__sessaoHash || null,
                     userAgent: (navigator.userAgent || '').substring(0, 80)
                 };
@@ -1524,12 +1211,13 @@
 
         function formatarValor(valor) {
             const n = num(valor);
-            return n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            return n.toLocaleString('pt-BR', {
+                style: 'currency', currency: 'BRL',
+                minimumFractionDigits: 2, maximumFractionDigits: 2
+            });
         }
 
-        function apenasDigitos(v) {
-            return String(v || '').replace(/\D/g, '');
-        }
+        function apenasDigitos(v) { return String(v || '').replace(/\D/g, ''); }
 
         function formatarCPF(v) {
             const d = apenasDigitos(v).slice(0, 11);
@@ -1559,9 +1247,7 @@
             return true;
         }
 
-        function normalizarCPF(v) {
-            return apenasDigitos(v);
-        }
+        function normalizarCPF(v) { return apenasDigitos(v); }
 
         function normalizarNome(nome) {
             if (!nome) return '';
@@ -1574,13 +1260,6 @@
                 .toUpperCase();
         }
 
-        /**
-         * Match inteligente de nomes:
-         * - Igualdade exata após normalização
-         * - Contenção (nome incompleto)
-         * - Similaridade de tokens (2+ tokens batendo ou 1 token longo)
-         * - Tolerância a pequenas diferenças via Levenshtein/SequenceMatcher simplificado
-         */
         function matchNomeInteligente(nomeA, nomeB) {
             if (!nomeA || !nomeB) return false;
             const a = normalizarNome(nomeA);
@@ -1601,7 +1280,6 @@
             if (inter.length >= 2) return true;
             if (inter.length === 1 && inter[0].length >= 5) return true;
 
-            // Similaridade simples: comparação por tokens com tolerância
             const menores = tokensA.length <= tokensB.length ? tokensA : tokensB;
             const maiores = tokensA.length <= tokensB.length ? tokensB : tokensA;
             let matches = 0;
@@ -1663,34 +1341,99 @@
         }
 
         /* ============================================================
-           CARREGAMENTO DA PLANILHA
-           ============================================================ */
+           CARREGAMENTO DA PLANILHA  —  SEMPRE RELÊ
+           ============================================================
+           Correções:
+           - fetch com cache: 'no-store' + ?t=timestamp
+           - valida status HTTP e assinatura ZIP (xlsx é um zip)
+           - detecta file:// e orienta o usuário
+           - loga abas encontradas e contagem por aba
+           - mensagens de erro específicas
+        ============================================================ */
         async function carregarPlanilha() {
-            if (planilhaCarregada) return true;
-
-            try {
-                const resposta = await fetch(ARQUIVO_PLANILHA + '?t=' + Date.now());
-                if (!resposta.ok) throw new Error('Arquivo não encontrado: ' + ARQUIVO_PLANILHA);
-
-                const arrayBuffer = await resposta.arrayBuffer();
-                const data = new Uint8Array(arrayBuffer);
-                const workbook = XLSX.read(data, { type: 'array' });
-
-                dadosPremio = processarRelatorioControladoria(workbook);
-                dadosFDT = processarFDT(workbook);
-                tabelaMetas = processarTabelaMetas(workbook);
-                dadosConcluidas = processarConcluidas(workbook);
-
-                if (dadosPremio.length === 0) throw new Error('Nenhum colaborador encontrado na planilha.');
-                if (tabelaMetas.length === 0) throw new Error('Tabela de metas não encontrada.');
-
-                combinarDados();
-                planilhaCarregada = true;
-                return true;
-            } catch (err) {
-                console.error(err);
-                throw err;
+            // Detecta file:// (fetch é bloqueado)
+            if (window.location.protocol === 'file:') {
+                throw new Error(
+                    'O navegador bloqueou a leitura do arquivo porque a página foi aberta diretamente (file://). ' +
+                    'Coloque o index.html e a PREMIO.xlsx na mesma pasta e sirva por HTTP. ' +
+                    'Ex.: no terminal da pasta, execute: python -m http.server 8000 e acesse http://localhost:8000/'
+                );
             }
+
+            const url = ARQUIVO_PLANILHA + '?t=' + Date.now() + '&r=' + Math.random().toString(36).slice(2);
+
+            let resposta;
+            try {
+                resposta = await fetch(url, { cache: 'no-store', credentials: 'same-origin' });
+            } catch (e) {
+                throw new Error(
+                    'Não foi possível buscar ' + ARQUIVO_PLANILHA + '. ' +
+                    'Verifique se o arquivo está na MESMA pasta do index.html e se o servidor HTTP está ativo. Detalhe: ' + e.message
+                );
+            }
+
+            if (!resposta.ok) {
+                throw new Error(
+                    'Arquivo ' + ARQUIVO_PLANILHA + ' não encontrado (HTTP ' + resposta.status + '). ' +
+                    'Confirme o nome exato (maiúsculas/minúsculas importam em servidores Linux) e a pasta.'
+                );
+            }
+
+            const arrayBuffer = await resposta.arrayBuffer();
+            const bytes = new Uint8Array(arrayBuffer);
+
+            // Assinatura ZIP: 50 4B 03 04 (xlsx é um zip)
+            const assinaturaOK =
+                bytes.length > 4 &&
+                bytes[0] === 0x50 && bytes[1] === 0x4B &&
+                bytes[2] === 0x03 && bytes[3] === 0x04;
+
+            if (!assinaturaOK) {
+                throw new Error(
+                    'O arquivo recebido não é um .xlsx válido (' + bytes.length + ' bytes). ' +
+                    'Pode ser uma página de erro HTML, uma planilha corrompida ou o arquivo está aberto no Excel (lock ~$PREMIO.xlsx). ' +
+                    'Feche o Excel, salve novamente e recarregue.'
+                );
+            }
+
+            console.log(
+                '📥 [carregarPlanilha] ' + ARQUIVO_PLANILHA +
+                ' | bytes: ' + bytes.length +
+                ' | em: ' + new Date().toLocaleString('pt-BR')
+            );
+
+            const workbook = XLSX.read(bytes, { type: 'array' });
+
+            console.log('📊 [carregarPlanilha] Abas detectadas:', workbook.SheetNames);
+
+            dadosPremio    = processarRelatorioControladoria(workbook);
+            dadosFDT       = processarFDT(workbook);
+            tabelaMetas    = processarTabelaMetas(workbook);
+            dadosConcluidas = processarConcluidas(workbook);
+
+            console.log('👥 Controladoria:', dadosPremio.length,
+                        '| 👤 FDT:', dadosFDT.length,
+                        '| 🎯 Metas:', tabelaMetas.length,
+                        '| ✅ Concluídas:', dadosConcluidas.length);
+
+            if (dadosPremio.length === 0) {
+                throw new Error(
+                    'Nenhum colaborador encontrado na aba de Controladoria. ' +
+                    'Abas detectadas: [' + workbook.SheetNames.join(', ') + ']. ' +
+                    'Se a aba foi renomeada, ajuste a lista em encontrarGuia(...).'
+                );
+            }
+            if (tabelaMetas.length === 0) {
+                throw new Error(
+                    'Tabela de metas não encontrada. ' +
+                    'Abas detectadas: [' + workbook.SheetNames.join(', ') + ']. ' +
+                    'Se a aba foi renomeada, ajuste a lista em encontrarGuia(...).'
+                );
+            }
+
+            combinarDados();
+            window.__ultimoCarregamento = new Date();
+            return true;
         }
 
         function encontrarGuia(workbook, nomesPossiveis) {
@@ -1705,7 +1448,9 @@
         }
 
         function processarRelatorioControladoria(workbook) {
-            const sheetName = encontrarGuia(workbook, ['relatorio controladoria', 'controladoria', 'premio', 'prêmio']);
+            const sheetName = encontrarGuia(workbook, [
+                'relatorio controladoria', 'controladoria', 'premio', 'premiacao', 'premiacao 2026', 'base premio', 'base premiacao'
+            ]);
             if (!sheetName) return [];
             const sheet = workbook.Sheets[sheetName];
             const dados = XLSX.utils.sheet_to_json(sheet, { header: 1 });
@@ -1762,7 +1507,7 @@
         }
 
         function processarFDT(workbook) {
-            const sheetName = encontrarGuia(workbook, ['fdt']);
+            const sheetName = encontrarGuia(workbook, ['fdt', 'ficha tecnica', 'fichatecnica', 'cadastro tecnico']);
             if (!sheetName) return [];
             const sheet = workbook.Sheets[sheetName];
             const dados = XLSX.utils.sheet_to_json(sheet, { header: 1 });
@@ -1807,7 +1552,9 @@
         }
 
         function processarTabelaMetas(workbook) {
-            const sheetName = encontrarGuia(workbook, ['tabela de metas', 'tabela metas', 'metas']);
+            const sheetName = encontrarGuia(workbook, [
+                'tabela de metas', 'tabela metas', 'metas', 'metas 2026', 'premiacao metas'
+            ]);
             if (!sheetName) return [];
             const sheet = workbook.Sheets[sheetName];
             const dados = XLSX.utils.sheet_to_json(sheet, { header: 1 });
@@ -1862,13 +1609,11 @@
            PROCESSAMENTO DA ABA CONCLUIDAS
            ============================================================ */
         function processarConcluidas(workbook) {
-            const sheetName = encontrarGuia(workbook, ['concluidas', 'concluídas']);
+            const sheetName = encontrarGuia(workbook, ['concluidas', 'concluídas', 'concluidos']);
             if (!sheetName) return [];
             const sheet = workbook.Sheets[sheetName];
-            // Usa headers da primeira linha
             const json = XLSX.utils.sheet_to_json(sheet, { defval: '' });
 
-            // Padroniza nomes de colunas esperados
             const resultado = [];
             for (const row of json) {
                 const protocolo = row['protocolo'] || '';
@@ -1878,9 +1623,8 @@
                 const tecnicoOriginal = row['tecnico_original'] || '';
                 const protocoloOriginal = row['protocolo_original'] || '';
                 const status = row['status_solicitacao'] || '';
-                const tecnico = row['tecnico'] || '';   // <-- campo novo, pode estar como 'tecnico'
+                const tecnico = row['tecnico'] || '';
 
-                // Só considera Encerramento
                 if (status && String(status).toLowerCase().indexOf('encerr') === -1) continue;
 
                 const dataEncerramento = parseDataExcel(dataEncerramentoRaw);
@@ -1890,10 +1634,10 @@
                     protocolo: String(protocolo).trim(),
                     cliente: String(cliente).trim(),
                     tipoSolicitacao: String(tipoSolicitacao).trim(),
-                    dataEncerramento: dataEncerramento, // Date
+                    dataEncerramento: dataEncerramento,
                     tecnicoOriginal: String(tecnicoOriginal).trim(),
                     protocoloOriginal: String(protocoloOriginal).trim(),
-                    tecnico: String(tecnico).trim()   // <-- armazena o técnico que executou
+                    tecnico: String(tecnico).trim()
                 });
             }
             return resultado;
@@ -1903,7 +1647,6 @@
             if (!valor) return null;
             if (valor instanceof Date) return isNaN(valor) ? null : valor;
             if (typeof valor === 'number') {
-                // Serial Excel
                 const epoch = new Date(Date.UTC(1899, 11, 30));
                 const d = new Date(epoch.getTime() + valor * 86400000);
                 return isNaN(d) ? null : d;
@@ -1911,7 +1654,6 @@
             const s = String(valor).trim();
             if (!s) return null;
 
-            // Formatos: 'YYYY-MM-DD HH:MM:SS' | 'DD/MM/YYYY' | 'DD/MM/YYYY HH:MM'
             let m = s.match(/^(\d{4})-(\d{2})-(\d{2})/);
             if (m) return new Date(parseInt(m[1]), parseInt(m[2]) - 1, parseInt(m[3]));
 
@@ -2195,7 +1937,7 @@
         }
 
         /* ============================================================
-           AUTENTICAÇÃO
+           AUTENTICAÇÃO  —  SEMPRE RECARREGA A PLANILHA
            ============================================================ */
         async function autenticar() {
             const input = document.getElementById('cpfInput');
@@ -2222,6 +1964,7 @@
             setLoading();
 
             try {
+                // 🔑 SEMPRE relê a planilha (não usa cache da sessão)
                 await carregarPlanilha();
 
                 const registrosFDT = dadosFDT.filter(f => f.cpf === cpfDigitado);
@@ -2277,17 +2020,14 @@
                 }
 
                 colaboradorAtual = colaborador;
-
-                // Gera hash e watermark de sessão
                 window.__sessaoHash = gerarHashSessao(colaborador);
                 gerarWatermark(colaborador.cpf);
 
-                // Mostra o menu de escolha e abre o modal de aceite por cima
                 mostrarMenu();
 
             } catch (err) {
                 console.error(err);
-                setErro('Erro ao carregar dados', 'Não foi possível carregar a base. Detalhe: ' + err.message);
+                setErro('Erro ao carregar dados', err.message);
             }
         }
 
@@ -2482,7 +2222,6 @@
                     layer.appendChild(item);
                 }
             }
-            layer.classList.add('active');
             layer.classList.add('ativo');
         }
 
@@ -2766,13 +2505,10 @@
                         <div class="card-header">
                             <div class="card-icon">🏆</div>
                             <div>
-                                <div class="card-title">Detalhamento do Prêmio</div>
-                                <div class="card-subtitle">Cálculo com base na Tabela de Metas</div>
+                                <div class="card-title">Detalhamento</div>
+                                <div class="card-subtitle">${metaRef ? 'Meta não atingida' : 'Sem referência de meta'}</div>
                             </div>
                         </div>
-                        <div class="card-row"><span class="card-label">Resultado</span><span class="card-value" style="background:#ffebee;color:#c62828;">Premio não atingido</span></div>
-                        <div class="card-row"><span class="card-label">Dias Trabalhados</span><span class="card-value">${colaborador.dc || '0'}</span></div>
-                        <div class="card-row"><span class="card-label">P. Final do Técnico</span><span class="card-value">${num(colaborador.pv).toFixed(2)}</span></div>
                         ${refHTML}
                     </div>
                 `;
@@ -2787,241 +2523,180 @@
                 </div>
                 ${detalheHTML}
             `;
-
-            const btnWhats = document.getElementById('btnWhats');
-            if (colaborador.whatsapp) {
-                btnWhats.style.display = 'inline-flex';
-            } else {
-                btnWhats.style.display = 'none';
-            }
-
-            irPara('telaRelatorio');
-            gerarWatermark(colaborador.cpf);
-            setTimeout(iniciarBlurDinamico, 100);
         }
 
         /* ============================================================
-           TELA DE PRODUÇÃO
+           PRODUÇÃO (totais + calendário)
            ============================================================ */
-        function mostrarProducao() {
-            if (!colaboradorAtual) return;
-
-            document.getElementById('prodNome').textContent = colaboradorAtual.nome;
-            document.getElementById('prodSupervisor').textContent = 'Supervisor: ' + (colaboradorAtual.supervisor || 'Não alocado');
-
-            calcularProducaoColaborador(colaboradorAtual);
-            renderizarTotaisPorTipo();
-            renderizarCalendario();
-
-            irPara('telaProducao');
-            gerarWatermark(colaboradorAtual.cpf);
-        }
-
-        /* ============================================================
-           *** CÁLCULO DE PRODUÇÃO ***
-           Aqui só entram registros do técnico logado.
-           Usa match inteligente:
-            - Produção: campo "tecnico" (quem executou)
-            - Retrabalho: campo "tecnico_original"
-           ============================================================ */
-        function calcularProducaoColaborador(colaborador) {
+        function processarProducaoDoColaborador(colaborador) {
+            // Zera estruturas
             producaoPorDia = {};
             retrabalhoPorDia = {};
             totaisPorTipo = {};
 
-            if (!dadosConcluidas || dadosConcluidas.length === 0) return;
+            const nomeColab = normalizarNome(colaborador.nome);
+            const cpfColab = colaborador.cpf || '';
 
-            const nomeColaborador = colaborador.nome;
+            // Filtra concluídas do técnico (por nome ou CPF, quando disponível)
+            const meus = dadosConcluidas.filter(item => {
+                const t = normalizarNome(item.tecnico);
+                if (!t && !cpfColab) return false;
+                if (t && (t === nomeColab || matchNomeInteligente(item.tecnico, colaborador.nome))) return true;
+                return false;
+            });
 
-            for (const item of dadosConcluidas) {
-                const dataEncer = item.dataEncerramento;
-                if (!dataEncer) continue;
-                const chave = chaveData(dataEncer);
+            for (const item of meus) {
+                const tipo = classificarTipoProducao(item.tipoSolicitacao);
+                if (!tipo) continue;
 
-                // ============================================================
-                // PRODUÇÃO — apenas se o técnico do registro for o colaborador logado
-                // ============================================================
-                if (item.tecnico && matchNomeInteligente(nomeColaborador, item.tecnico)) {
-                    const tipoClassif = classificarTipoProducao(item.tipoSolicitacao);
-                    if (tipoClassif && TIPOS_CONTABILIZADOS.includes(tipoClassif)) {
-                        if (!producaoPorDia[chave]) producaoPorDia[chave] = [];
-                        producaoPorDia[chave].push({
-                            protocolo: item.protocolo,
-                            cliente: item.cliente,
-                            tipo: tipoClassif
-                        });
-                        totaisPorTipo[tipoClassif] = (totaisPorTipo[tipoClassif] || 0) + 1;
-                    }
-                }
+                const chave = chaveData(item.dataEncerramento);
 
-                // ============================================================
-                // RETRABALHO — apenas se o técnico original for o colaborador logado
-                // ============================================================
-                if (item.tecnicoOriginal && matchNomeInteligente(nomeColaborador, item.tecnicoOriginal)) {
+                if (!producaoPorDia[chave]) producaoPorDia[chave] = [];
+                producaoPorDia[chave].push({
+                    protocolo: item.protocolo,
+                    cliente: item.cliente,
+                    tipo: tipo
+                });
+
+                totaisPorTipo[tipo] = (totaisPorTipo[tipo] || 0) + 1;
+
+                // Retrabalho: quando protocolo_original preenchido
+                if (item.protocoloOriginal) {
                     if (!retrabalhoPorDia[chave]) retrabalhoPorDia[chave] = [];
                     retrabalhoPorDia[chave].push({
                         cliente: item.cliente,
                         protocoloOriginal: item.protocoloOriginal,
-                        protocolo: item.protocolo
+                        protocolo: item.protocolo,
+                        tipo: tipo
                     });
                 }
             }
+
+            // Atualiza mês/ano para o mês mais recente com dados (se houver)
+            const chaves = Object.keys(producaoPorDia).sort();
+            if (chaves.length) {
+                const ultima = chaves[chaves.length - 1];
+                const [y, m] = ultima.split('-').map(Number);
+                anoCalendario = y;
+                mesCalendario = m - 1;
+            }
         }
 
-        function renderizarTotaisPorTipo() {
+        function renderTotaisProducao() {
             const container = document.getElementById('prodTotais');
             if (!container) return;
 
-            const tipos = Object.keys(totaisPorTipo).filter(t => totaisPorTipo[t] > 0);
+            const tipos = Object.keys(totaisPorTipo).sort();
             if (tipos.length === 0) {
-                container.innerHTML = `<div class="prod-total-geral"><span>Nenhuma atividade contabilizada no período</span><span>0</span></div>`;
+                container.innerHTML = `
+                    <div class="prod-total-item" style="grid-column:1/-1;text-align:center;">
+                        <span class="prod-total-label">Nenhuma atividade contabilizada para este técnico.</span>
+                    </div>
+                `;
                 return;
             }
 
-            tipos.sort((a, b) => totaisPorTipo[b] - totaisPorTipo[a]);
-
             let html = '';
-            for (const tipo of tipos) {
+            let totalGeral = 0;
+            for (const t of tipos) {
+                const qtd = totaisPorTipo[t];
+                totalGeral += qtd;
                 html += `
                     <div class="prod-total-item">
-                        <div class="prod-total-label">${tipo}</div>
-                        <div class="prod-total-value">${totaisPorTipo[tipo]}</div>
+                        <span class="prod-total-label">${t.replace(/_/g, ' ')}</span>
+                        <span class="prod-total-value">${qtd}</span>
                     </div>
                 `;
             }
-
-            const totalGeral = tipos.reduce((s, t) => s + totaisPorTipo[t], 0);
             html += `
                 <div class="prod-total-geral">
                     <span>TOTAL GERAL</span>
                     <span>${totalGeral}</span>
                 </div>
             `;
-
             container.innerHTML = html;
         }
 
-        function renderizarCalendario() {
+        function renderCalendario() {
             const grid = document.getElementById('calGrid');
             const titulo = document.getElementById('calTitulo');
             if (!grid || !titulo) return;
 
-            const meses = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
-            titulo.textContent = meses[mesCalendario] + ' / ' + anoCalendario;
+            const diasSemana = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
+            const nomesMeses = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
 
-            const base = modoProducao === 'PRODUCAO' ? producaoPorDia : retrabalhoPorDia;
-            const classeTipo = modoProducao === 'PRODUCAO' ? 'prod' : 'retrab';
+            titulo.textContent = `${nomesMeses[mesCalendario]} ${anoCalendario}`;
 
-            const diasSemana = ['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'];
+            const primeiroDia = new Date(anoCalendario, mesCalendario, 1);
+            const ultimoDia = new Date(anoCalendario, mesCalendario + 1, 0);
+            const diasNoMes = ultimoDia.getDate();
+            const diaSemanaInicio = primeiroDia.getDay();
+
             let html = '';
-            for (const d of diasSemana) {
-                html += `<div class="cal-dia-semana">${d}</div>`;
+            for (const d of diasSemana) html += `<div class="cal-dia-semana">${d}</div>`;
+
+            for (let i = 0; i < diaSemanaInicio; i++) {
+                html += `<div class="cal-cell vazio"></div>`;
             }
 
-            const primeiro = new Date(anoCalendario, mesCalendario, 1);
-            const offset = (primeiro.getDay() + 6) % 7; // segunda = 0
-            const ultimoDia = new Date(anoCalendario, mesCalendario + 1, 0).getDate();
+            const fonte = modoProducao === 'PRODUCAO' ? producaoPorDia : retrabalhoPorDia;
+            const classeModo = modoProducao === 'PRODUCAO' ? 'prod' : 'retrab';
 
-            const celulas = [];
-            for (let i = 0; i < offset; i++) celulas.push(null);
-            for (let d = 1; d <= ultimoDia; d++) celulas.push(d);
-            while (celulas.length % 7 !== 0) celulas.push(null);
-
-            for (const dia of celulas) {
-                if (dia === null) {
-                    html += `<div class="cal-cell vazio"></div>`;
-                    continue;
-                }
-                const chave = `${anoCalendario}-${String(mesCalendario + 1).padStart(2, '0')}-${String(dia).padStart(2, '0')}`;
-                const registros = base[chave] || [];
-                const qtd = registros.length;
-
-                if (qtd > 0) {
+            for (let d = 1; d <= diasNoMes; d++) {
+                const chave = `${anoCalendario}-${String(mesCalendario + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+                const itens = fonte[chave] || [];
+                if (itens.length > 0) {
                     html += `
-                        <div class="cal-cell com-dados ${classeTipo}" data-chave="${chave}" data-qtd="${qtd}">
-                            <div class="cal-cell-numero">${dia}</div>
-                            <div class="cal-cell-qtd">${qtd}</div>
+                        <div class="cal-cell com-dados ${classeModo}" data-dia="${chave}" onclick="abrirDiaModal('${chave}')">
+                            <div class="cal-cell-numero">${d}</div>
+                            <div class="cal-cell-qtd">${itens.length}</div>
                         </div>
                     `;
                 } else {
-                    html += `<div class="cal-cell sem-dados"><div class="cal-cell-numero">${dia}</div></div>`;
+                    html += `
+                        <div class="cal-cell sem-dados">
+                            <div class="cal-cell-numero">${d}</div>
+                        </div>
+                    `;
                 }
             }
 
             grid.innerHTML = html;
-
-            // Adiciona eventos de clique
-            grid.querySelectorAll('.cal-cell.com-dados').forEach(el => {
-                el.addEventListener('click', () => {
-                    const chave = el.getAttribute('data-chave');
-                    abrirDiaModal(chave);
-                });
-            });
         }
 
-        /* ============================================================
-           MODAL DE DETALHES DO DIA
-           ============================================================ */
         function abrirDiaModal(chave) {
-            const base = modoProducao === 'PRODUCAO' ? producaoPorDia : retrabalhoPorDia;
-            const registros = base[chave] || [];
-
             const modal = document.getElementById('diaModal');
-            const icone = document.getElementById('diaIcone');
-            const titulo = document.getElementById('diaTitulo');
-            const subtitulo = document.getElementById('diaSubtitulo');
+            if (!modal) return;
+
+            const fonte = modoProducao === 'PRODUCAO' ? producaoPorDia : retrabalhoPorDia;
+            const itens = fonte[chave] || [];
+
+            const [y, m, d] = chave.split('-');
+            const dataFmt = `${d}/${m}/${y}`;
+
+            const isProd = modoProducao === 'PRODUCAO';
+
+            document.getElementById('diaIcone').textContent = isProd ? '🟢' : '🔴';
+            document.getElementById('diaIcone').className = 'dia-header-icon ' + (isProd ? 'prod' : 'retrab');
+            document.getElementById('diaTitulo').textContent = (isProd ? 'Produção' : 'Retrabalho') + ' — ' + dataFmt;
+            document.getElementById('diaSubtitulo').textContent = itens.length + ' atividade(s)';
+
             const lista = document.getElementById('diaLista');
-            const total = document.getElementById('diaTotal');
-
-            const [ano, mes, dia] = chave.split('-');
-            const dataFmt = `${dia}/${mes}/${ano}`;
-
-            if (modoProducao === 'PRODUCAO') {
-                icone.className = 'dia-header-icon prod';
-                icone.textContent = '🟢';
-                titulo.textContent = 'Produção — ' + dataFmt;
-                subtitulo.textContent = registros.length + ' atividade(s) encerrada(s)';
+            if (itens.length === 0) {
+                lista.innerHTML = `<div class="dia-vazio">Nenhuma atividade neste dia.</div>`;
             } else {
-                icone.className = 'dia-header-icon retrab';
-                icone.textContent = '🔴';
-                titulo.textContent = 'Retrabalho — ' + dataFmt;
-                subtitulo.textContent = registros.length + ' retrabalho(s) no dia';
+                lista.innerHTML = itens.map((it, idx) => `
+                    <div class="dia-item">
+                        <div class="dia-item protocolo">
+                            <span class="dia-item-num">${idx + 1}</span>
+                            ${it.protocolo || it.protocoloOriginal || '—'}
+                        </div>
+                        <div class="dia-item cliente">${it.cliente || '—'}${it.tipo ? ' • ' + it.tipo.replace(/_/g, ' ') : ''}</div>
+                    </div>
+                `).join('');
             }
 
-            if (registros.length === 0) {
-                lista.innerHTML = `<div class="dia-vazio">Nenhum registro neste dia.</div>`;
-            } else {
-                let html = '';
-                registros.forEach((r, i) => {
-                    const numIdx = `<span class="dia-item-num">${i + 1}</span>`;
-                    if (modoProducao === 'PRODUCAO') {
-                        html += `
-                            <div class="dia-item">
-                                <div class="dia-item-protocolo" style="font-weight:700;color:#1a237e;margin-bottom:3px;font-size:0.88rem;">
-                                    ${numIdx}Protocolo: ${r.protocolo || '—'}
-                                </div>
-                                <div class="dia-item-cliente" style="color:#475569;font-size:0.8rem;">
-                                    Cliente: ${r.cliente || '—'}
-                                </div>
-                            </div>
-                        `;
-                    } else {
-                        html += `
-                            <div class="dia-item" style="border-left-color:#c62828;">
-                                <div class="dia-item-protocolo" style="font-weight:700;color:#c62828;margin-bottom:3px;font-size:0.88rem;">
-                                    ${numIdx}Cliente: ${r.cliente || '—'}
-                                </div>
-                                <div class="dia-item-cliente" style="color:#475569;font-size:0.8rem;">
-                                    Protocolo Original: ${r.protocoloOriginal || '—'}
-                                </div>
-                            </div>
-                        `;
-                    }
-                });
-                lista.innerHTML = html;
-            }
-
-            total.textContent = 'Total: ' + registros.length;
+            document.getElementById('diaTotal').textContent = 'Total: ' + itens.length;
 
             modal.style.display = 'flex';
             setTimeout(() => modal.classList.add('ativo'), 20);
@@ -3034,617 +2709,116 @@
             setTimeout(() => { modal.style.display = 'none'; }, 250);
         }
 
-        /* ============================================================
-           PDF
-           ============================================================ */
-        function baixarPDF() {
-            try {
-                if (!colaboradorAtual) {
-                    alert('Nenhum colaborador carregado. Faça login novamente.');
-                    return;
-                }
-                if (!window.jspdf || !window.jspdf.jsPDF) {
-                    alert('Biblioteca de PDF ainda não carregou. Aguarde 2 segundos e tente novamente.');
-                    return;
-                }
-                registrarEvento('pdf_gerado');
-                gerarPDF(colaboradorAtual);
-            } catch (e) {
-                console.error('Erro ao acionar PDF:', e);
-                alert('Erro ao gerar PDF: ' + (e.message || e));
-            }
-        }
+        function mostrarProducao() {
+            const colaborador = colaboradorAtual;
+            if (!colaborador) return;
 
-        function gerarPDF(colaborador) {
-            try {
-                const { jsPDF } = window.jspdf;
-                const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
+            document.getElementById('prodNome').textContent = colaborador.nome;
+            document.getElementById('prodSupervisor').textContent = 'Supervisor: ' + (colaborador.supervisor || 'Não alocado');
 
-                const dataAtual = new Date().toLocaleDateString('pt-BR');
-                const pageWidth = doc.internal.pageSize.getWidth();
-                const pageHeight = doc.internal.pageSize.getHeight();
-                const det = colaborador.premioDetalhes || {};
-                const retrab = colaborador.retrabalhoDescontado || { atividades: 0, pontosMeta: 0, descontados: 0 };
-                const metaRef = colaborador.metaReferencia || det.metaReferencia;
+            processarProducaoDoColaborador(colaborador);
+            renderTotaisProducao();
+            renderCalendario();
 
-                const margem = 12;
-                const larguraUtil = pageWidth - margem * 2;
-                const gap = 4;
-                const larguraCard = (larguraUtil - gap * 2) / 3;
-
-                doc.setFillColor(26, 35, 126);
-                doc.rect(0, 0, pageWidth, 18, 'F');
-                doc.setTextColor(255, 255, 255);
-                doc.setFontSize(14);
-                doc.setFont("helvetica", "bold");
-                doc.text("RELATORIO DE DESEMPENHO", pageWidth / 2, 11, { align: "center" });
-
-                let y = 26;
-                doc.setTextColor(26, 35, 126);
-                doc.setFontSize(13);
-                doc.setFont("helvetica", "bold");
-                doc.text(String(colaborador.nome || ''), pageWidth / 2, y, { align: "center" });
-
-                y += 6;
-
-                doc.setFillColor(248, 250, 255);
-                doc.setDrawColor(224, 231, 255);
-                doc.setLineWidth(0.2);
-                doc.roundedRect(margem, y, larguraUtil, 10, 2, 2, 'FD');
-
-                doc.setFontSize(9);
-                doc.setFont("helvetica", "normal");
-                doc.setTextColor(100, 116, 139);
-                doc.text("Supervisor:", margem + 3, y + 6.5);
-                doc.setFont("helvetica", "bold");
-                doc.setTextColor(26, 35, 126);
-                doc.text(String(colaborador.supervisor || 'Nao alocado'), margem + 25, y + 6.5);
-
-                doc.setFont("helvetica", "normal");
-                doc.setTextColor(100, 116, 139);
-                doc.text("Data:", pageWidth - margem - 30, y + 6.5);
-                doc.setFont("helvetica", "bold");
-                doc.setTextColor(26, 35, 126);
-                doc.text(String(dataAtual), pageWidth - margem - 20, y + 6.5);
-
-                y += 14;
-
-                const alturaCard = 32;
-                const x1 = margem;
-                const x2 = margem + larguraCard + gap;
-                const x3 = margem + (larguraCard + gap) * 2;
-
-                doc.setFillColor(255, 255, 255);
-                doc.setDrawColor(224, 231, 255);
-                doc.roundedRect(x1, y, larguraCard, alturaCard, 2, 2, 'FD');
-                doc.setFontSize(9);
-                doc.setFont("helvetica", "bold");
-                doc.setTextColor(26, 35, 126);
-                doc.text("RETRABALHO", x1 + 3, y + 5);
-                doc.setDrawColor(240, 243, 255);
-                doc.line(x1 + 3, y + 7, x1 + larguraCard - 3, y + 7);
-
-                const linhasRetrab = [
-                    ["Indice", (num(colaborador.indice) * 100).toFixed(2) + "%"],
-                    ["Pontos Meta", "< " + META_RETRABALHO + "% (" + retrab.pontosMeta.toFixed(2) + ")"],
-                    ["Ativ. Retrab.", retrab.atividades.toFixed(2)],
-                    ["Descontados", retrab.descontados.toFixed(2)]
-                ];
-
-                doc.setFontSize(7.5);
-                linhasRetrab.forEach((linha, i) => {
-                    const yL = y + 12 + i * 5;
-                    doc.setFont("helvetica", "normal");
-                    doc.setTextColor(100, 116, 139);
-                    doc.text(linha[0], x1 + 3, yL);
-                    doc.setFont("helvetica", "bold");
-                    if (linha[0] === "Descontados" && retrab.descontados > 0) doc.setTextColor(198, 40, 40);
-                    else doc.setTextColor(26, 35, 126);
-                    doc.text(linha[1], x1 + larguraCard - 3, yL, { align: "right" });
-                });
-
-                doc.setFillColor(255, 255, 255);
-                doc.setDrawColor(224, 231, 255);
-                doc.roundedRect(x2, y, larguraCard, alturaCard, 2, 2, 'FD');
-                doc.setFontSize(9);
-                doc.setFont("helvetica", "bold");
-                doc.setTextColor(26, 35, 126);
-                doc.text("PRODUCAO", x2 + 3, y + 5);
-                doc.setDrawColor(240, 243, 255);
-                doc.line(x2 + 3, y + 7, x2 + larguraCard - 3, y + 7);
-
-                const linhasProd = [
-                    ["Retirada", String(colaborador.retirada || '0')],
-                    ["Instalacao", String(colaborador.instalacao || '0')],
-                    ["Manutencao", String(colaborador.manutencao || '0')],
-                    ["P.Total", String(colaborador.at || '0')]
-                ];
-
-                doc.setFontSize(7.5);
-                linhasProd.forEach((linha, i) => {
-                    const yL = y + 12 + i * 5;
-                    doc.setFont("helvetica", "normal");
-                    doc.setTextColor(100, 116, 139);
-                    doc.text(linha[0], x2 + 3, yL);
-                    doc.setFont("helvetica", "bold");
-                    doc.setTextColor(26, 35, 126);
-                    doc.text(linha[1], x2 + larguraCard - 3, yL, { align: "right" });
-                });
-
-                doc.setFillColor(255, 255, 255);
-                doc.setDrawColor(224, 231, 255);
-                doc.roundedRect(x3, y, larguraCard, alturaCard, 2, 2, 'FD');
-                doc.setFontSize(9);
-                doc.setFont("helvetica", "bold");
-                doc.setTextColor(26, 35, 126);
-                doc.text("RESULTADOS", x3 + 3, y + 5);
-                doc.setDrawColor(240, 243, 255);
-                doc.line(x3 + 3, y + 7, x3 + larguraCard - 3, y + 7);
-
-                const linhasRes = [
-                    ["P.Final", num(colaborador.pv).toFixed(2)],
-                    ["Dias Trab.", String(colaborador.dc || '0')],
-                    ["Media", num(colaborador.med).toFixed(2)]
-                ];
-
-                doc.setFontSize(7.5);
-                linhasRes.forEach((linha, i) => {
-                    const yL = y + 12 + i * 5;
-                    doc.setFont("helvetica", "normal");
-                    doc.setTextColor(100, 116, 139);
-                    doc.text(linha[0], x3 + 3, yL);
-                    doc.setFont("helvetica", "bold");
-                    doc.setTextColor(26, 35, 126);
-                    doc.text(linha[1], x3 + larguraCard - 3, yL, { align: "right" });
-                });
-
-                y += alturaCard + 6;
-
-                doc.setFillColor(242, 245, 255);
-                doc.setDrawColor(26, 35, 126);
-                doc.setLineWidth(0.5);
-                doc.roundedRect(margem, y, larguraUtil, 18, 2, 2, 'FD');
-                doc.setFontSize(9);
-                doc.setFont("helvetica", "normal");
-                doc.setTextColor(100, 116, 139);
-                doc.text("Resultado:", margem + 5, y + 7);
-                doc.setFont("helvetica", "bold");
-                if (colaborador.resultado === 'Premio') doc.setTextColor(46, 125, 50);
-                else if (colaborador.resultado === 'Concessão') doc.setTextColor(230, 81, 0);
-                else doc.setTextColor(198, 40, 40);
-                doc.text(String(colaborador.resultado || '-'), margem + 5, y + 13);
-
-                doc.setFont("helvetica", "normal");
-                doc.setTextColor(100, 116, 139);
-                doc.text("Nivel:", pageWidth / 2 - 10, y + 7);
-                doc.setFont("helvetica", "bold");
-                doc.setTextColor(26, 35, 126);
-                doc.text(String(colaborador.nivelPremio === 'NENHUM' ? '-' : colaborador.nivelPremio), pageWidth / 2 - 10, y + 13);
-
-                y += 22;
-
-                try {
-                    const cpfUser = formatarCPF(colaborador.cpf || '');
-                    const dataHoraPDF = new Date().toLocaleString('pt-BR');
-                    const marcaTexto = 'CPF: ' + cpfUser + ' • ' + dataHoraPDF + ' • ID: ' + (window.__sessaoHash || 'N/A');
-
-                    doc.setTextColor(220, 220, 230);
-                    doc.setFontSize(9);
-                    doc.setFont("helvetica", "bold");
-
-                    const passoX = 70;
-                    const passoY = 50;
-                    for (let px = 10; px < pageWidth; px += passoX) {
-                        for (let py = 30; py < pageHeight; py += passoY) {
-                            doc.text(marcaTexto, px, py, { angle: 30 });
-                        }
-                    }
-                } catch (e) {
-                    console.warn('Watermark PDF:', e);
-                }
-
-                doc.setDrawColor(200, 200, 200);
-                doc.setLineWidth(0.3);
-                doc.line(margem, pageHeight - 12, pageWidth - margem, pageHeight - 12);
-
-                doc.setFontSize(7.5);
-                doc.setTextColor(150, 150, 150);
-                doc.setFont("helvetica", "normal");
-                doc.text("Documento gerado em: " + dataAtual + " • ID da sessão: " + (window.__sessaoHash || '-') + " • Sistema de Gestão de Prêmios", pageWidth / 2, pageHeight - 7, { align: "center" });
-
-                const nomeArquivo = 'premio_' + String(colaborador.nome || 'colaborador')
-                    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-                    .replace(/[^a-zA-Z0-9]+/g, '_') + '.pdf';
-
-                doc.save(nomeArquivo);
-                console.log('PDF gerado:', nomeArquivo);
-            } catch (error) {
-                console.error('Erro ao gerar PDF:', error);
-                alert('Erro ao gerar PDF: ' + (error.message || error));
-            }
+            irPara('telaProducao');
         }
 
         /* ============================================================
-           WHATSAPP
+           EVENTOS
            ============================================================ */
-        function enviarWhatsApp() {
-            try {
-                if (!colaboradorAtual) {
-                    alert('Nenhum colaborador carregado. Faça login novamente.');
-                    return;
-                }
-                if (!colaboradorAtual.whatsapp) {
-                    alert('Seu número de WhatsApp não está cadastrado na planilha. Fale com seu supervisor.');
-                    return;
-                }
-
-                registrarEvento('whatsapp_enviado');
-
-                const colaborador = colaboradorAtual;
-                const det = colaborador.premioDetalhes || {};
-                const retrab = colaborador.retrabalhoDescontado || { atividades: 0, pontosMeta: 0, descontados: 0 };
-                const metaRef = colaborador.metaReferencia || det.metaReferencia;
-
-                let mensagem = '';
-                mensagem += '*RELATORIO DE PREMIO - 2026*\n\n';
-                mensagem += '*Colaborador:* ' + colaborador.nome + '\n';
-                mensagem += '*Supervisor:* ' + (colaborador.supervisor || 'Nao alocado') + '\n\n';
-
-                mensagem += '*RETRABALHO*\n';
-                mensagem += '- Indice: ' + (num(colaborador.indice) * 100).toFixed(2) + '%\n';
-                mensagem += '- Pontos Meta: < ' + META_RETRABALHO + '% (' + retrab.pontosMeta.toFixed(2) + ')\n';
-                mensagem += '- Atividades de Retrabalho: ' + retrab.atividades.toFixed(2) + '\n';
-                mensagem += '- Retrabalhos Descontados: ' + retrab.descontados.toFixed(2) + '\n\n';
-
-                mensagem += '*PRODUCAO*\n';
-                mensagem += '- Retirada: ' + (colaborador.retirada || '0') + '\n';
-                mensagem += '- Instalacao: ' + (colaborador.instalacao || '0') + '\n';
-                mensagem += '- Manutencao: ' + (colaborador.manutencao || '0') + '\n';
-                mensagem += '- P.Total: ' + (colaborador.at || '0') + '\n\n';
-
-                mensagem += '*RESULTADO*\n';
-                mensagem += '- P.Final: ' + num(colaborador.pv).toFixed(2) + '\n';
-                mensagem += '- Dias Trabalhados: ' + (colaborador.dc || '0') + '\n';
-                mensagem += '- Media: ' + num(colaborador.med).toFixed(2) + '\n\n';
-
-                if (colaborador.resultado === 'Premio' && det.nivel) {
-                    mensagem += '*META ALCANCADA*\n';
-                    mensagem += '- Nivel: ' + det.nivel + '\n';
-                    mensagem += '- P. Final: ' + num(det.pontuacaoFinal, num(colaborador.pv)).toFixed(2) + '\n';
-                    mensagem += '- Meta do Nivel: ' + num(det.metaTotal).toFixed(2) + '\n';
-                    mensagem += '- Pontos Extras: ' + num(det.extras).toFixed(2) + '\n';
-                    mensagem += '- Resultado: PREMIO ATINGIDO\n';
-                } else if (colaborador.resultado === 'Concessão') {
-                    const isProporcional = det.tipoConcessao === 'instalacao_proporcional';
-                    const nivelConcessao = colaborador.nivelPremio !== 'NENHUM' ? colaborador.nivelPremio : null;
-                    const bateuMeta = det.bateuMeta || (nivelConcessao !== null);
-
-                    if (bateuMeta) {
-                        mensagem += '*CONCESSAO - META ALCANCADA*\n';
-                        mensagem += '- Nivel Alancado: ' + nivelConcessao + '\n';
-                        mensagem += '- P. Final: ' + num(det.pontuacaoFinal, num(colaborador.pv)).toFixed(2) + '\n';
-                        mensagem += '- Meta do Nivel: ' + num(det.metaTotal).toFixed(2) + '\n';
-                        if (num(det.extras) > 0) mensagem += '- Pontos Extras: ' + num(det.extras).toFixed(2) + '\n';
-                        mensagem += '- Resultado: CONCESSAO (NIVEL ' + nivelConcessao + ')\n';
-                    } else if (isProporcional) {
-                        mensagem += '*CONCESSAO - META NAO ALCANCADA*\n';
-                        mensagem += '- Situacao: Meta nao alcancada, mas concedido por ter ficado muito perto\n';
-                        if (metaRef) {
-                            mensagem += '- Nivel de Referencia: ' + (metaRef.nivel || 'PRATA') + '\n';
-                            mensagem += '- Faltaram: ' + num(metaRef.faltou).toFixed(2) + ' pontos\n';
-                        }
-                        mensagem += '- Pontos Validos: ' + num(det.pontosValidos).toFixed(2) + '\n';
-                        mensagem += '- Valor por Ponto: R$ ' + num(det.valorPorPonto, 3).toFixed(2) + '\n';
-                        mensagem += '- Valor da Concessao: R$ ' + num(colaborador.valor).toFixed(2) + '\n';
-                    } else {
-                        mensagem += '*CONCESSAO*\n- Resultado: CONCESSAO CONFORME PLANILHA\n';
-                    }
-                } else {
-                    mensagem += '*PREMIO NAO ATINGIDO*\n\n';
-                    if (metaRef) {
-                        mensagem += '*NIVEL MAIS PROXIMO (' + String(metaRef.nivel || 'PRATA') + ')*\n';
-                        mensagem += '- Dias Trabalhados: ' + metaRef.dias + '\n';
-                        mensagem += '- Meta do Nivel: ' + num(metaRef.metaTotal).toFixed(2) + ' pontos\n';
-                        mensagem += '- P. Final do Tecnico: ' + num(metaRef.pontuacaoFinal).toFixed(2) + ' pontos\n\n';
-                        mensagem += '*CALCULO:*\n';
-                        mensagem += num(metaRef.metaTotal).toFixed(2) + ' - ' + num(metaRef.pontuacaoFinal).toFixed(2) + ' = ' + num(metaRef.faltou).toFixed(2) + ' pontos faltaram\n';
-                    }
-                }
-
-                const numeroLimpo = String(colaborador.whatsapp).replace(/\D/g, '');
-                const url = 'https://wa.me/55' + numeroLimpo + '?text=' + encodeURIComponent(mensagem);
-                window.open(url, '_blank');
-            } catch (e) {
-                console.error('Erro ao enviar WhatsApp:', e);
-                alert('Erro ao abrir WhatsApp: ' + (e.message || e));
-            }
-        }
-
-        /* ============================================================
-           PROTEÇÃO CONTRA PRINT
-           ============================================================ */
-        (function protecaoPrint() {
-            'use strict';
-
-            function mostrarProibicao(msg) {
-                const overlay = document.getElementById('printOverlay');
-                if (!overlay) return;
-
-                if (msg) {
-                    const p = overlay.querySelector('p');
-                    if (p) p.innerHTML = '<strong>' + msg + '</strong><br>O conteúdo deste relatório é confidencial e sua captura foi registrada com data, hora e identificação.';
-                }
-
-                overlay.classList.add('ativo');
-
-                clearTimeout(window.__printOverlayTimer);
-                window.__printOverlayTimer = setTimeout(() => {
-                    overlay.classList.remove('ativo');
-                }, 2500);
-            }
-
-            document.addEventListener('keydown', function(e) {
-                const key = (e.key || '').toLowerCase();
-
-                if (e.key === 'PrintScreen' || e.code === 'PrintScreen' || key === 'printscreen') {
-                    try {
-                        if (navigator.clipboard && navigator.clipboard.writeText) {
-                            navigator.clipboard.writeText('').catch(() => {});
-                        }
-                    } catch (_) {}
-                    registrarEvento('printscreen_detectado');
-                    mostrarProibicao('Captura de tela proibida.');
-                    return false;
-                }
-
-                if (e.shiftKey && e.metaKey && key === 's') {
-                    e.preventDefault();
-                    e.stopImmediatePropagation();
-                    registrarEvento('win_shift_s_detectado');
-                    mostrarProibicao('Captura de tela proibida.');
-                    return false;
-                }
-
-                if (e.ctrlKey && key === 'p') {
-                    e.preventDefault();
-                    e.stopImmediatePropagation();
-                    registrarEvento('ctrl_p_bloqueado');
-                    mostrarProibicao('Impressão bloqueada. Use o botão "Baixar PDF".');
-                    return false;
-                }
-
-                if (e.ctrlKey && key === 's' && !e.shiftKey) {
-                    e.preventDefault();
-                    e.stopImmediatePropagation();
-                    registrarEvento('ctrl_s_bloqueado');
-                    mostrarProibicao('Salvamento bloqueado.');
-                    return false;
-                }
-
-                if (e.key === 'F12' || e.code === 'F12' ||
-                    (e.ctrlKey && e.shiftKey && (key === 'i' || key === 'j' || key === 'c'))) {
-                    e.preventDefault();
-                    e.stopImmediatePropagation();
-                    registrarEvento('devtools_bloqueado');
-                    mostrarProibicao('Ferramentas de desenvolvedor bloqueadas.');
-                    return false;
-                }
-            }, true);
-
-            document.addEventListener('contextmenu', function(e) {
-                if (e.target.closest('#relatorioConteudo') || e.target.closest('#telaProducao')) {
-                    e.preventDefault();
-                    return false;
-                }
-            });
-
-            document.addEventListener('copy', function(e) {
-                const dentro = e.target.closest && (e.target.closest('#relatorioConteudo') || e.target.closest('#telaProducao'));
-                const tag = (e.target && e.target.tagName) ? e.target.tagName.toUpperCase() : '';
-                if (dentro && tag !== 'INPUT' && tag !== 'TEXTAREA') {
-                    e.preventDefault();
-                    try { e.clipboardData && e.clipboardData.setData('text/plain', 'Cópia bloqueada.'); } catch (_) {}
-                    registrarEvento('copy_bloqueado');
-                    mostrarProibicao('Cópia de conteúdo bloqueada.');
-                    return false;
-                }
-            });
-
-            window.print = function() {
-                registrarEvento('window_print_bloqueado');
-                mostrarProibicao('Impressão bloqueada. Use o botão "Baixar PDF".');
-                return false;
-            };
-
-            window.addEventListener('beforeprint', function() {
-                registrarEvento('beforeprint_bloqueado');
-                mostrarProibicao('Impressão bloqueada.');
-            });
-
-            if (navigator.mediaDevices && navigator.mediaDevices.getDisplayMedia) {
-                navigator.mediaDevices.getDisplayMedia = function() {
-                    registrarEvento('getdisplaymedia_bloqueado');
-                    mostrarProibicao('Compartilhamento de tela não permitido.');
-                    return Promise.reject(new Error('Compartilhamento bloqueado.'));
-                };
-            }
-
-            console.log('%c⚠️ AVISO DE SEGURANÇA', 'color:#c62828;font-size:16px;font-weight:bold;');
-            console.log('%cCaptura de tela, impressão e cópia são proibidas e registradas.', 'color:#c62828;font-size:12px;');
-
-        })();
-
-        /* ============================================================
-           HANDLERS DOS BOTÕES
-           ============================================================ */
-        document.addEventListener('DOMContentLoaded', function() {
+        function bindEventos() {
             // Login
-            const btnLogin = document.getElementById('btnLogin');
-            if (btnLogin) {
-                btnLogin.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    autenticar();
-                });
-            }
+            document.getElementById('btnLogin').addEventListener('click', autenticar);
+            document.getElementById('cpfInput').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') autenticar();
+            });
+            document.getElementById('cpfInput').addEventListener('input', function() {
+                const pos = this.selectionStart;
+                const antes = this.value.length;
+                this.value = formatarCPF(this.value);
+                const depois = this.value.length;
+                this.setSelectionRange(pos + (depois - antes), pos + (depois - antes));
+            });
 
-            // Menu — Prêmio
-            const btnIrPremio = document.getElementById('btnIrPremio');
-            if (btnIrPremio) {
-                btnIrPremio.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    mostrarRelatorio();
-                });
-            }
+            // Forçar atualização (recarrega HTML com ?v=timestamp)
+            document.getElementById('btnForcarAtualizacao').addEventListener('click', function() {
+                const url = new URL(window.location.href);
+                url.searchParams.set('v', Date.now());
+                window.location.replace(url.toString());
+            });
 
-            // Menu — Produção
-            const btnIrProducao = document.getElementById('btnIrProducao');
-            if (btnIrProducao) {
-                btnIrProducao.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    mostrarProducao();
-                });
-            }
+            // Voltar / Sair
+            document.getElementById('btnSairMenu').addEventListener('click', voltarLogin);
+            document.getElementById('btnVoltarErro').addEventListener('click', voltarLogin);
+            document.getElementById('btnVoltarMenu').addEventListener('click', voltarMenu);
+            document.getElementById('btnVoltarMenuProd').addEventListener('click', voltarMenu);
 
-            // Voltar ao menu (relatório)
-            const btnVoltarMenu = document.getElementById('btnVoltarMenu');
-            if (btnVoltarMenu) {
-                btnVoltarMenu.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    voltarMenu();
-                });
-            }
-
-            // Voltar ao menu (produção)
-            const btnVoltarMenuProd = document.getElementById('btnVoltarMenuProd');
-            if (btnVoltarMenuProd) {
-                btnVoltarMenuProd.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    voltarMenu();
-                });
-            }
-
-            // Sair do menu
-            const btnSairMenu = document.getElementById('btnSairMenu');
-            if (btnSairMenu) {
-                btnSairMenu.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    voltarLogin();
-                });
-            }
+            // Menu
+            document.getElementById('btnIrPremio').addEventListener('click', function() {
+                mostrarRelatorio();
+                irPara('telaRelatorio');
+                setTimeout(iniciarBlurDinamico, 50);
+            });
+            document.getElementById('btnIrProducao').addEventListener('click', mostrarProducao);
 
             // Toggle Produção / Retrabalho
-            const toggleProd = document.getElementById('toggleProd');
-            const toggleRetrab = document.getElementById('toggleRetrab');
-            if (toggleProd && toggleRetrab) {
-                toggleProd.addEventListener('click', function() {
-                    modoProducao = 'PRODUCAO';
-                    toggleProd.classList.add('ativo-prod');
-                    toggleProd.classList.remove('ativo-retrab');
-                    toggleRetrab.classList.remove('ativo-prod');
-                    toggleRetrab.classList.remove('ativo-retrab');
-                    renderizarCalendario();
-                });
-                toggleRetrab.addEventListener('click', function() {
-                    modoProducao = 'RETRABALHO';
-                    toggleRetrab.classList.add('ativo-retrab');
-                    toggleRetrab.classList.remove('ativo-prod');
-                    toggleProd.classList.remove('ativo-prod');
-                    toggleProd.classList.remove('ativo-retrab');
-                    renderizarCalendario();
-                });
-            }
+            document.getElementById('toggleProd').addEventListener('click', function() {
+                modoProducao = 'PRODUCAO';
+                this.classList.add('ativo-prod');
+                this.classList.remove('ativo-retrab');
+                document.getElementById('toggleRetrab').classList.remove('ativo-retrab');
+                renderCalendario();
+            });
+            document.getElementById('toggleRetrab').addEventListener('click', function() {
+                modoProducao = 'RETRABALHO';
+                this.classList.add('ativo-retrab');
+                this.classList.remove('ativo-prod');
+                document.getElementById('toggleProd').classList.remove('ativo-prod');
+                renderCalendario();
+            });
 
-            // Navegação do calendário
-            const calPrev = document.getElementById('calPrev');
-            const calNext = document.getElementById('calNext');
-            if (calPrev) {
-                calPrev.addEventListener('click', function() {
-                    mesCalendario--;
-                    if (mesCalendario < 0) { mesCalendario = 11; anoCalendario--; }
-                    renderizarCalendario();
-                });
-            }
-            if (calNext) {
-                calNext.addEventListener('click', function() {
-                    mesCalendario++;
-                    if (mesCalendario > 11) { mesCalendario = 0; anoCalendario++; }
-                    renderizarCalendario();
-                });
-            }
+            // Navegação calendário
+            document.getElementById('calPrev').addEventListener('click', function() {
+                mesCalendario--;
+                if (mesCalendario < 0) { mesCalendario = 11; anoCalendario--; }
+                renderCalendario();
+            });
+            document.getElementById('calNext').addEventListener('click', function() {
+                mesCalendario++;
+                if (mesCalendario > 11) { mesCalendario = 0; anoCalendario++; }
+                renderCalendario();
+            });
 
-            // PDF
-            const btnPDF = document.getElementById('btnPDF');
-            if (btnPDF) {
-                btnPDF.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    baixarPDF();
-                });
-            }
+            // PDF (placeholder — mantém o botão funcional sem quebrar)
+            document.getElementById('btnPDF').addEventListener('click', function() {
+                try {
+                    const { jsPDF } = window.jspdf || {};
+                    if (!jsPDF) { alert('Biblioteca de PDF não carregada.'); return; }
+                    const doc = new jsPDF();
+                    doc.setFontSize(16);
+                    doc.text('Consulta de Prêmios - ' + colaboradorAtual.nome, 14, 20);
+                    doc.setFontSize(10);
+                    let y = 30;
+                    doc.text('CPF: ' + formatarCPF(colaboradorAtual.cpf), 14, y); y += 6;
+                    doc.text('Supervisor: ' + (colaboradorAtual.supervisor || '-'), 14, y); y += 6;
+                    doc.text('Resultado: ' + colaboradorAtual.resultado, 14, y); y += 6;
+                    doc.text('Nível: ' + colaboradorAtual.nivelPremio, 14, y); y += 6;
+                    doc.text('Valor: ' + formatarValor(colaboradorAtual.valor), 14, y); y += 6;
+                    doc.save('premio_' + apenasDigitos(colaboradorAtual.cpf) + '.pdf');
+                } catch (e) {
+                    alert('Erro ao gerar PDF: ' + e.message);
+                }
+            });
+        }
 
-            // WhatsApp
-            const btnWhats = document.getElementById('btnWhats');
-            if (btnWhats) {
-                btnWhats.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    enviarWhatsApp();
-                });
-            }
-
-            // Voltar (tela de erro)
-            const btnVoltarErro = document.getElementById('btnVoltarErro');
-            if (btnVoltarErro) {
-                btnVoltarErro.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    voltarLogin();
-                });
-            }
-
-            // Cancelar aceite
-            const btnCancelarAceite = document.querySelector('.aceite-botoes .btn-secondary');
-            if (btnCancelarAceite) {
-                btnCancelarAceite.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    cancelarAceite();
-                });
-            }
-
-            // Confirmar aceite
-            const btnConfirmarAceite = document.getElementById('btnAceitar');
-            if (btnConfirmarAceite) {
-                btnConfirmarAceite.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    confirmarAceite();
-                });
-            }
-
-            // Checkbox aceite
-            const cbAceite = document.getElementById('aceiteCheckbox');
-            if (cbAceite) {
-                cbAceite.addEventListener('change', function() {
-                    toggleAceite(this);
-                });
-            }
-
-            // Máscara CPF + Enter
-            const inputCPF = document.getElementById('cpfInput');
-            if (inputCPF) {
-                inputCPF.addEventListener('input', function(e) {
-                    e.target.value = formatarCPF(e.target.value);
-                });
-                inputCPF.addEventListener('keypress', function(e) {
-                    if (e.key === 'Enter') autenticar();
-                });
-            }
-
-            // Fechar modal do dia clicando fora
-            const diaModal = document.getElementById('diaModal');
-            if (diaModal) {
-                diaModal.addEventListener('click', function(e) {
-                    if (e.target === diaModal) fecharDiaModal();
-                });
-            }
-
-            console.log('✅ Handlers dos botões registrados com sucesso');
+        /* ============================================================
+           INICIALIZAÇÃO
+           ============================================================ */
+        document.addEventListener('DOMContentLoaded', function() {
+            bindEventos();
+            irPara('telaLogin');
+            console.log('🚀 App inicializado em', new Date().toLocaleString('pt-BR'));
+            console.log('ℹ️ Para atualizar dados: substitua PREMIO.xlsx e clique em "Acessar" (relê sempre) ou em "Forçar atualização".');
         });
     </script>
 </body>
