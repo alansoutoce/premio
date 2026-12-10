@@ -1913,8 +1913,7 @@
                 if (!linha || linha.length < 5) continue;
 
                 const status = (linha[colStatus] || '').toString();
-                // 🔥 CORREÇÃO: Filtra apenas o que está "Encerrado" ou "Concluído"
-                if (status && !status.toLowerCase().includes('encerr') && !status.toLowerCase().includes('conclu')) continue;
+                if (status && status.toLowerCase().indexOf('encerr') === -1) continue;
 
                 const dataEncerramento = parseDataExcel(linha[colData]);
                 if (!dataEncerramento) continue;
@@ -3343,7 +3342,7 @@
 
                     if (bateuMeta) {
                         mensagem += '*CONCESSAO - META ALCANCADA*\n';
-                        mensagem += '- Nivel Alcancado: ' + nivelConcessao + '\n';
+                        mensagem += '- Nivel Alancado: ' + nivelConcessao + '\n';
                         mensagem += '- P. Final: ' + num(det.pontuacaoFinal, num(colaborador.pv)).toFixed(2) + '\n';
                         mensagem += '- Meta do Nivel: ' + num(det.metaTotal).toFixed(2) + '\n';
                         if (num(det.extras) > 0) mensagem += '- Pontos Extras: ' + num(det.extras).toFixed(2) + '\n';
